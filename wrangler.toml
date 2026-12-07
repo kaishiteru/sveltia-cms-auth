@@ -3,5 +3,5 @@ main = "src/index.js"
 compatibility_date = "2026-11-11"
 
 [vars]
-ALLOWED_DOMAINS = "kaishiteru.pages.dev"
+ALLOWED_DOMAINS = "kaishiteru.pages.dev, www.kaishiteru.com, kaishiteru.com"
 GITHUB_CLIENT_ID = "Iv23liEEtRf5cnUynU5n"
